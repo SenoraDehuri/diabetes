@@ -1,6 +1,7 @@
 import streamlit as st
 import joblib
 import numpy as np
+import sklearn
 
 # Load the saved model and scaler
 loaded_model = joblib.load("diabetes_model.pkl")
